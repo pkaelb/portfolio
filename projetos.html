@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projetos — Pedro Kael</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" aria-label="Navegação principal">
+    <nav class="site-nav">
+      <a class="site-nav__brand" href="index.html">Pedro Kael</a>
+      <ul class="site-nav__links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="projetos.html" aria-current="page">Projetos</a></li>
+        <li><a href="trabalhos.html">Trabalhos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="inicio" class="hero projetos-hero" aria-labelledby="projetos-title">
+      <video class="hero__video projetos-hero__video" autoplay loop muted playsinline aria-label="Vídeo de fundo da página Projetos">
+        <source src="assets/video/projetos-loop.mp4" type="video/mp4">
+      </video>
+      <div class="hero__overlay projetos-hero__overlay" aria-hidden="true"></div>
+      <div class="projetos-hero__conteudo">
+        <h1 id="projetos-title">Projetos Independentes</h1>
+        <a class="hero__link projetos-hero__link" href="#lista-projetos">Conheça meus projetos autorais <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section id="lista-projetos" class="projetos-grade-section" aria-label="Projetos em destaque">
+      <div class="projetos-grade">
+        <article class="projeto-card">
+          <img class="projeto-card__imagem" src="assets/img/capa-sessao-fotos.jpg" alt="Capa do projeto Sessão de Fotos">
+          <div class="projeto-card__conteudo">
+            <h2>Manis Power</h2>
+            <a class="projeto-card__botao" href="sessao-fotos.html">Veja+</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><p>Pedro Kael — direção, roteiro e narrativas</p><a href="contato.html">Entre em contato</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>

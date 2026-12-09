@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O Amanhã Que Você Me Deu — Pedro Kael</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" aria-label="Navegação principal">
+    <nav class="site-nav">
+      <a class="site-nav__brand" href="index.html">Pedro Kael</a>
+      <ul class="site-nav__links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="projetos.html">Projetos</a></li>
+        <li><a href="trabalhos.html" aria-current="page">Trabalhos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="bate-poeira-hero" aria-labelledby="amanha-title">
+      <img
+        src="assets/img/fundo-trabalho-04.jpg"
+        alt=""
+        aria-hidden="true"
+        style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:0;"
+      >
+      <div
+        aria-hidden="true"
+        style="position:absolute; inset:0; background:rgba(15,23,42,.72); z-index:1;"
+      ></div>
+      <div class="bate-poeira-hero__conteudo" style="position:relative; z-index:2;">
+        <a class="trabalho-voltar" href="trabalhos.html">← Voltar para Trabalhos Acadêmicos</a>
+        <p class="roteiro__cena">ESPM • Cinema e Audiovisual — Mini Documentário</p>
+        <h1 id="amanha-title" style="color:#dbeafe;">O Amanhã Que Você Me Deu</h1>
+        <p class="bate-poeira-hero__texto">
+          O Documentário foi elaborado para um trabalho da disciplina de linguagem, do qual o objetivo era desenvolver um mini documentário de 3 a 5 minutos, com o tema livre.
+        </p>
+        <p class="bate-poeira-hero__texto">
+          O Amanhã que você me deu retrata a história de uma mãe e filho, do qual em experiências diferentes chegam á uma única conclusão: "Nunca desistir". Mas de onde veio isso? O mini documentário busca explorar a história de vida da mãe, e como ela influenciou o filho a nunca desistir, mesmo diante das dificuldades da vida, fazendo referência não só ao amanhã que os pais da mãe deu á ela, mas como ela deu esse presente ao filho.
+        </p>
+        <a class="btn-destaque" href="#video-obra">Veja o mini documentário <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section class="bate-poeira-ficha-section" aria-labelledby="ficha-title">
+      <div class="bate-poeira-ficha-section__inner">
+        <header>
+          <p class="roteiro__cena">FICHA TÉCNICA</p>
+          <h2 id="ficha-title">Produção Audiovisual</h2>
+        </header>
+        <dl class="bate-poeira-ficha-grid">
+          <div><dt>Ano</dt><dd>2026</dd></div>
+          <div><dt>Formato</dt><dd>Mini Documentário</dd></div>
+          <div><dt>Instituição</dt><dd>Cinema e Audiovisual | ESPM</dd></div>
+          <div><dt>Direção</dt><dd>Pedro Kael</dd></div>
+          <div><dt>Roteiro / Pesquisa</dt><dd>Pedro Kael</dd></div>
+          <div><dt>Direção de Fotografia</dt><dd>Pedro Kael</dd></div>
+          <div><dt>Som Direto</dt><dd>Pedro Kael</dd></div>
+          <div><dt>Montagem / Edição</dt><dd>Pedro Kael</dd></div>
+          <div><dt>Entrevistados / Personagens</dt><dd>Adriana Brizola e Pedro Kael</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="video-obra" class="videoclipe-section" aria-labelledby="video-title">
+      <h2 id="video-title" class="sr-only">Vídeo da obra</h2>
+      <iframe
+        src="https://www.youtube.com/embed/hUATynEX96Q"
+        title="O Amanhã Que Você Me Deu"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
+      <nav class="trabalho-navegacao">
+        <a class="btn-destaque" href="trabalho-05.html">Próximo Trabalho →</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Pedro Kael — direção, roteiro e narrativas</p>
+    <a href="contato.html">Entre em contato</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
